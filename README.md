@@ -1,6 +1,12 @@
 # MOOD Sports Skills
 
-Three Agent Skills for athletes help you score a recovery check-in, calculate even race splits for a run or swim, and compare pool lengths using swimming SWOLF scores. Each skill includes instructions for your assistant and a Python 3 calculator that uses only the standard library.
+MOOD Sports Skills gives amateur and professional endurance athletes three calculators they can use in an AI assistant: a morning recovery check-in, a race pace calculator for running and swimming, and a swimming efficiency calculator that scores each pool length using SWOLF (seconds + strokes).
+
+A runner preparing for a first 10K can turn a finish-time goal into kilometre splits. A competitive swimmer or triathlon coach can use a target swim time to set 100 m splits, then compare two lengths of the same stroke to see whether the difference came from time or stroke count. Before a session, an athlete can record how they slept, how sore they feel, and how their heart rate variability (HRV) compares with their usual baseline.
+
+## How do I use a Strava activity with these skills?
+
+Copy the distance and elapsed time from your Strava activity into your assistant. For example, ask “My Strava run was 10 km in 52 minutes. What would even splits look like over that distance?” The race pacing skill gives a reference pace of **5:12/km**. You can compare those targets with the splits you actually ran. The same workflow works with a watch summary or training diary. You choose the numbers to share, and the calculator runs locally without a Strava login.
 
 ## Choose a skill
 
